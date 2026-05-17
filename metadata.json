@@ -1,0 +1,10 @@
+{
+  "name": "AI 퍼스널 컬러 컨설턴트 (AI Personal Color)",
+  "description": "사진 한 장으로 분석하는 당신만의 퍼스널 컬러. AI 분석 전문가가 제안하는 피부 톤, 대비감, 계절별 컬러 분석 서비스를 체험해보세요.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
